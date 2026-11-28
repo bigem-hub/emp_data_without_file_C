@@ -94,7 +94,6 @@ This project was created to practice C programming fundamentals, especially stru
 ---
 
 <p align="center">
-  Made with ❤️ and C
   <br>
   <strong>Learning C, one project at a time.</strong>
 </p>
